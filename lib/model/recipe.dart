@@ -2,7 +2,7 @@ class Recipe{
     String imgUrl;
     String title;
 
-    // Constructor
+    // Constructor for list
     Recipe({required this.imgUrl, required this.title});
 
     static List<Recipe> samples = 
